@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>우가뿌가 반도실록 · 얌쌤의 한국사 카드툰</title>
-<meta name="description" content="얌쌤의 한국사 카드툰 《우가뿌가 반도실록》 1화~37화 아카이브. 구석기부터 고려 시대까지 4장씩 바로 감상하세요.">
+<meta name="description" content="얌쌤의 한국사 카드툰 《우가뿌가 반도실록》 1화~38화 아카이브. 구석기부터 고려 시대까지 4장씩 바로 감상하세요.">
 <meta name="theme-color" content="#f6f1e7">
 <meta property="og:title" content="《우가뿌가 반도실록》 한국사 카드툰">
-<meta property="og:description" content="구석기부터 고려 시대까지, 얌쌤의 한국사 카드툰 1~37화를 로그인 없이 바로 감상하세요.">
+<meta property="og:description" content="구석기부터 고려 시대까지, 얌쌤의 한국사 카드툰 1~38화를 로그인 없이 바로 감상하세요.">
 <meta property="og:image" content="https://yamsam92.github.io/history-toon/img/ep01.webp">
 <meta property="og:url" content="https://yamsam92.github.io/history-toon/">
 <meta property="og:type" content="website">
@@ -424,7 +424,7 @@
       <button id="backBtn" class="btn btn-icon hidden" aria-label="목록으로">←</button>
       <div>
         <h1 class="brand-title" id="headerTitle">《우가뿌가 반도실록》</h1>
-        <div class="brand-sub" id="headerSub">1화 ~ 37화 · 총 148장</div>
+        <div class="brand-sub" id="headerSub">1화 ~ 38화 · 총 152장</div>
       </div>
     </div>
     <div class="actions">
@@ -438,12 +438,12 @@
   <div class="hero">
     <div class="hero-text">
       <h2>📚 얌쌤의 한국사 카드툰 아카이브</h2>
-      <p id="progressText">1화부터 37화까지 탭해서 바로 감상하세요.</p>
+      <p id="progressText">1화부터 38화까지 탭해서 바로 감상하세요.</p>
     </div>
   </div>
 
   <div class="filter-wrap" id="filterBar">
-    <button class="chip active" data-era="all">전체 (37)</button>
+    <button class="chip active" data-era="all">전체 (38)</button>
     <button class="chip" data-era="구석기">구석기 (1~3)</button>
     <button class="chip" data-era="신석기">신석기 (4~6)</button>
     <button class="chip" data-era="청동기·고조선">청동기·고조선 (7~10)</button>
@@ -454,7 +454,7 @@
     <button class="chip" data-era="삼국·특집">삼국·특집 (23)</button>
     <button class="chip" data-era="남북국">남북국 (29~31)</button>
     <button class="chip" data-era="후삼국">후삼국 (32~34)</button>
-    <button class="chip" data-era="고려">고려 (35~37)</button>
+    <button class="chip" data-era="고려">고려 (35~38)</button>
   </div>
 
   <div class="grid" id="epGrid"></div>
@@ -512,7 +512,8 @@ const EPISODES = [
   { ep: 34, era: "후삼국", title: "후삼국 통일 · 비전 신라 구원과 신검의 배신", desc: "비전 경순왕의 마인드 스톤, 아이언맨 왕건의 구원과 네뷸라 신검의 배신! 935 신라 항복과 936 일리천, 후삼국 통일!" },
   { ep: 35, era: "고려", title: "고려의 기틀과 광종 · 노비안검법과 과거제", desc: "태조의 유언과 호족의 갑질, 스파이더맨 광종의 흑화! 956 노비안검법과 958 과거제, 쌍기의 건의로 황제국을 선포하다" },
   { ep: 36, era: "고려", title: "고려와 거란 · 서희의 외교 담판과 강동 6주", desc: "닥터 스트레인지 서희의 1400만 가지 수! 993 거란 1차 침입과 안융진 승리, 1대1 담판으로 압록강 남안 강동 6주를 얻다" },
-  { ep: 37, era: "고려", title: "귀주대첩과 천리장성 · 거란 2·3차 침입 격퇴", desc: "1010 개경 함락과 양규의 포로 3만 구출, 1018 흥화진 수공과 1019 귀주대첩! 금화 8지 개선례와 천리장성, 벽란도의 평화" }
+  { ep: 37, era: "고려", title: "귀주대첩과 천리장성 · 거란 2·3차 침입 격퇴", desc: "1010 개경 함락과 양규의 포로 3만 구출, 1018 흥화진 수공과 1019 귀주대첩! 금화 8지 개선례와 천리장성, 벽란도의 평화" },
+  { ep: 38, era: "고려", title: "문벌 귀족과 묘청의 서경 천도 운동", desc: "경원 이씨 이자겸의 발호와 1126 이자겸의 난, 묘청의 칭제건원과 서경 천도, 1135 묘청의 난! 문신들의 용·호랑이 문신과 무신 정중부의 초록 눈빛" }
 ];
 
 const pad2 = n => String(n).padStart(2, "0");
