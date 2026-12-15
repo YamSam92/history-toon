@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>우가뿌가 반도실록 · 얌쌤의 한국사 카드툰</title>
+<meta name="description" content="얌쌤의 한국사 카드툰 《우가뿌가 반도실록》 1화~29화 아카이브. 구석기부터 남북국 시대까지 4장씩 바로 감상하세요.">
+<meta name="theme-color" content="#f6f1e7">
+<meta property="og:title" content="《우가뿌가 반도실록》 한국사 카드툰">
+<meta property="og:description" content="구석기부터 남북국 시대까지, 얌쌤의 한국사 카드툰 1~29화를 로그인 없이 바로 감상하세요.">
+<meta property="og:image" content="https://yamsam92.github.io/history-toon/img/ep01.webp">
+<meta property="og:url" content="https://yamsam92.github.io/history-toon/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Jua&display=swap">
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --bg-card: #fffdf8;
+    --bg-sub: #ebe3d3;
+    --text: #221c15;
+    --text-muted: #706252;
+    --border: #dfd4c0;
+    --accent: #b84a27;
+    --accent-soft: #fae7df;
+    --era-paleo: #7c5c3e;
+    --era-neo: #3f7a58;
+    --era-bronze: #a86c1e;
+    --era-iron: #46658c;
+    --era-three: #7a428c;
+    --shadow: 0 4px 14px rgba(34, 28, 21, 0.08);
+    --radius: 14px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171411;
+      --bg-card: #221e19;
+      --bg-sub: #2d2720;
+      --text: #f3ece1;
+      --text-muted: #a99b88;
+      --border: #3a3229;
+      --accent: #e06d46;
+      --accent-soft: #3a231b;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  [data-theme="dark"] {
+    --bg: #171411;
+    --bg-card: #221e19;
+    --bg-sub: #2d2720;
+    --text: #f3ece1;
+    --text-muted: #a99b88;
+    --border: #3a3229;
+    --accent: #e06d46;
+    --accent-soft: #3a231b;
+    --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-bottom: calc(28px + env(safe-area-inset-bottom));
+  }
+
+  /* Header */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--bg);
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+  }
+
+  .topbar-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .brand-title {
+    font-family: "Do Hyeon", "Jua", sans-serif;
+    font-size: 21px;
+    letter-spacing: -0.02em;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: inherit;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--bg-sub);
+    color: var(--text);
+    border: 1px solid var(--border);
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: transparent;
+  }
+  .btn-icon {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    font-size: 16px;
+  }
+
+  /* Container */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 14px 16px 0;
+  }
+
+  /* Filter Bar */
+  .filter-wrap {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scrollbar-width: none;
+  }
+  .filter-wrap::-webkit-scrollbar { display: none; }
+
+  .chip {
+    flex-shrink: 0;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--bg-card);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    transition: all 0.15s ease;
+  }
+  .chip.active {
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+  }
+
+  /* Summary Banner */
+  .hero {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .hero-text h2 {
+    font-family: "Do Hyeon", sans-serif;
+    font-size: 17px;
+    margin: 0 0 2px;
+  }
+  .hero-text p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  /* Episode Grid */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  @media (min-width: 640px) {
+    .grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+  }
+  @media (min-width: 860px) {
+    .grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .ep-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.14s ease;
+    padding: 0;
+  }
+  .ep-card:active { transform: scale(0.98); }
+
+  .thumb-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: var(--bg-sub);
+    overflow: hidden;
+  }
+  .thumb-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+  }
+  .ep-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(20, 16, 12, 0.78);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+  }
+  .read-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 999px;
+  }
+
+  .ep-info {
+    padding: 10px 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+  .era-tag {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .ep-title {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Reader View */
+  .reader {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 12px 12px 0;
+  }
+  .reader-header {
+    text-align: center;
+    padding: 10px 8px 14px;
+  }
+  .reader-header .era-tag {
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 4px;
+  }
+  .reader-header h2 {
+    font-family: "Do Hyeon", sans-serif;
+    font-size: 22px;
+    margin: 0 0 4px;
+  }
+  .reader-header p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .pages-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .page-frame {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .page-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .page-num {
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-muted);
+    padding: 6px 0;
+    background: var(--bg-sub);
+  }
+
+  .reader-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 18px 0 12px;
+  }
+  .reader-nav .btn {
+    flex: 1;
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+  .reader-nav .btn:disabled {
+    opacity: 0.4;
+    cursor: default;
+    transform: none;
+  }
+
+  /* Binge Mode Divider */
+  .binge-ep-block {
+    margin-bottom: 36px;
+  }
+  .binge-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 14px;
+    padding: 10px 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+  }
+  .binge-divider .ep-num {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 800;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+  .binge-divider .ep-name {
+    font-family: "Do Hyeon", sans-serif;
+    font-size: 17px;
+    min-width: 0;
+  }
+
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <button id="backBtn" class="btn btn-icon hidden" aria-label="목록으로">←</button>
+      <div>
+        <h1 class="brand-title" id="headerTitle">《우가뿌가 반도실록》</h1>
+        <div class="brand-sub" id="headerSub">1화 ~ 29화 · 총 116장</div>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="bingeBtn" class="btn btn-primary">전체 정주행</button>
+      <button id="themeBtn" class="btn btn-icon" aria-label="테마 전환">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main id="listView" class="container">
+  <div class="hero">
+    <div class="hero-text">
+      <h2>📚 얌쌤의 한국사 카드툰 아카이브</h2>
+      <p id="progressText">1화부터 29화까지 탭해서 바로 감상하세요.</p>
+    </div>
+  </div>
+
+  <div class="filter-wrap" id="filterBar">
+    <button class="chip active" data-era="all">전체 (29)</button>
+    <button class="chip" data-era="구석기">구석기 (1~3)</button>
+    <button class="chip" data-era="신석기">신석기 (4~6)</button>
+    <button class="chip" data-era="청동기·고조선">청동기·고조선 (7~10)</button>
+    <button class="chip" data-era="철기·여러 나라">철기·여러 나라 (11~13)</button>
+    <button class="chip" data-era="삼국·백제">삼국·백제 (14~16, 20~21, 26)</button>
+    <button class="chip" data-era="삼국·고구려">삼국·고구려 (17~19, 24~25, 27)</button>
+    <button class="chip" data-era="삼국·신라">삼국·신라 (22, 28)</button>
+    <button class="chip" data-era="삼국·특집">삼국·특집 (23)</button>
+    <button class="chip" data-era="남북국">남북국 (29)</button>
+  </div>
+
+  <div class="grid" id="epGrid"></div>
+</main>
+
+<main id="readerView" class="reader hidden">
+  <div class="reader-header" id="readerHeader">
+    <span class="era-tag" id="readerEra"></span>
+    <h2 id="readerTitle"></h2>
+    <p id="readerDesc"></p>
+  </div>
+  <div class="pages-stack" id="pagesStack"></div>
+  <div class="reader-nav" id="readerNav">
+    <button class="btn" id="prevEpBtn">◀ 이전 화</button>
+    <button class="btn" id="toListBtn">목록</button>
+    <button class="btn btn-primary" id="nextEpBtn">다음 화 ▶</button>
+  </div>
+</main>
+
+<script>
+const EPISODES = [
+  { ep: 1, era: "구석기", title: "구석기 5090 돌도끼", desc: "형님 우가·막내 뿌가의 뗀석기 생존기" },
+  { ep: 2, era: "구석기", title: "왜 선사시대?", desc: "문자가 없어서 온갖 오해를 받는 구석기 인류" },
+  { ep: 3, era: "구석기", title: "뿌섭의 유물 언박싱", desc: "팀 돌, 노 원시, 전곡리 노키아 주먹도끼 난입" },
+  { ep: 4, era: "신석기", title: "드디어 내 집 마련", desc: "강가 리버뷰 움집과 신석기 혁명 스타트" },
+  { ep: 5, era: "신석기", title: "간석기와 농사", desc: "씨앗 무한 리필 치트키와 애플 간석기 프로 맥스" },
+  { ep: 6, era: "신석기", title: "빗살무늬토기", desc: "뜨끈한 국밥 밈과 바위에 꽂힌 비파형 동검" },
+  { ep: 7, era: "청동기·고조선", title: "갑질의 시작 · 청동기 편", desc: "군장 우가와 순박한 돌쇠의 첫 등장" },
+  { ep: 8, era: "청동기·고조선", title: "내 무덤 좀 웅장하게 · 고인돌 편", desc: "권력의 상징 탁자식 고인돌 건설기" },
+  { ep: 9, era: "청동기·고조선", title: "고조선(상) · 곰 부족과 단군왕검", desc: "백단군과 수동 날씨 스태프, 그리고 마그네틱 위만" },
+  { ep: 10, era: "청동기·고조선", title: "고조선(하) · 마그네틱 위만", desc: "중계 무역 직구 수수료와 한나라 침략, 8조법·60조 약관" },
+  { ep: 11, era: "철기·여러 나라", title: "여러 나라의 성장 · 부여·옥저·동예", desc: "이경영 금와왕, 소금집 옥저, 서장훈 동예 촌장" },
+  { ep: 12, era: "철기·여러 나라", title: "주몽과 고구려", desc: "양궁 국대 주몽의 자라 다리와 고구려 건국" },
+  { ep: 13, era: "철기·여러 나라", title: "여러 나라의 성장 · 삼한 편", desc: "개노답 3형제 마한·변한·진한과 헬창 덩이쇠" },
+  { ep: 14, era: "삼국·백제", title: "백제와 신라의 시작", desc: "침착맨 온조왕과 원펀맨 박혁거세의 만남" },
+  { ep: 15, era: "삼국·백제", title: "백제의 전성기 · 마한과 신분제", desc: "고이왕 율령·16관등과 우가·뿌가·돌쇠 신분 체험" },
+  { ep: 16, era: "삼국·백제", title: "백제의 전성기 · 근초고왕과 문화", desc: "평양성 기습, 백제 로켓해운, 칠지도 멀티툴" },
+  { ep: 17, era: "삼국·고구려", title: "고구려의 위기와 소수림왕", desc: "전연·백제 위기 속 불교·태학·율령 3종 리모델링" },
+  { ep: 18, era: "삼국·고구려", title: "광개토대왕 · 영토 확장의 끝판왕", desc: "영락 연호·만주 쓸기·내물왕 구원·호우명 그릇" },
+  { ep: 19, era: "삼국·고구려", title: "장수왕 · 남하 정책과 평양 천도", desc: "98세 장수·광개토대왕릉비·나제동맹·한성 함락" },
+  { ep: 20, era: "삼국·백제", title: "백제의 눈물 · 웅진 천도와 무령왕", desc: "한정선 한쫀쿠·웅진 천도·22담로·무령왕릉 지석" },
+  { ep: 21, era: "삼국·백제", title: "성왕 · 사비 천도와 진흥왕의 배신", desc: "남부여 리브랜딩, 한강 반반 치킨 먹튀와 Take the L" },
+  { ep: 22, era: "삼국·신라", title: "신라의 전성기 · 진흥왕과 순수비 플렉스", desc: "진흥왕 순수비 셀카 자랑에 극대노한 백제 위덕왕·고구려 평원왕" },
+  { ep: 23, era: "삼국·특집", title: "삼국시대 불교와 유물 플렉스 특집", desc: "이차돈 흰 우유(?), 반가사유상·금동대향로·서산 마애불" },
+  { ep: 24, era: "삼국·고구려", title: "고구려 vs 수나라 · 을지문덕의 살수대첩", desc: "봄바르디로 수양제·퉁퉁퉁 사후르 우중문 vs 래퍼 을지문덕" },
+  { ep: 25, era: "삼국·고구려", title: "고구려 vs 당나라 · 연개소문과 안시성", desc: "텐겐 연개소문·트랄랄레로 당태종 vs 양만춘, 대머리 김춘추 나당연합" },
+  { ep: 26, era: "삼국·백제", title: "백제의 마지막 불꽃 · 황산벌 전투와 의자왕", desc: "치멘토 소정방·고길동 김유신 vs 레오니다스 계백" },
+  { ep: 27, era: "삼국·고구려", title: "고구려의 비극 · 평양성 함락과 나당전쟁", desc: "연개소문 사후 내분, 668년 평양성 함락과 대머리 문무왕 극대노" },
+  { ep: 28, era: "삼국·신라", title: "나당전쟁 · 매소성과 기벌포 삼국통일", desc: "안승·3인방 연합 매소성 대승, 카푸치노 아사시노 설인귀 기벌포 격파!" },
+  { ep: 29, era: "남북국", title: "해동성국 발해 · 대조영과 남북국 시대", desc: "북부대공 대조영(무왕·문왕 유전) vs 보네카 암발라부 이해고, 남북국 유물!" }
+];
+
+const pad2 = n => String(n).padStart(2, "0");
+
+// 저장소가 막힌 브라우저(사생활 보호 모드·iframe 등)에서도 뷰어가 멈추지 않게 감싼다
+const memStore = {};
+const safeStore = {
+  get(key) {
+    try { return window.localStorage.getItem(key); }
+    catch (e) { return memStore[key] ?? null; }
+  },
+  set(key, value) {
+    try { window.localStorage.setItem(key, value); }
+    catch (e) { memStore[key] = value; }
+  },
+  sessionGet(key) {
+    try { return window.sessionStorage.getItem(key); }
+    catch (e) { return memStore["s:" + key] ?? null; }
+  },
+  sessionSet(key, value) {
+    try { window.sessionStorage.setItem(key, value); }
+    catch (e) { memStore["s:" + key] = value; }
+  }
+};
+
+const isRead = ep => safeStore.get(`read_ep_${ep}`) === "1";
+const markRead = ep => safeStore.set(`read_ep_${ep}`, "1");
+
+let currentEra = "all";
+let currentEp = null;
+let isBinge = false;
+
+const listView = document.getElementById("listView");
+const readerView = document.getElementById("readerView");
+const epGrid = document.getElementById("epGrid");
+const backBtn = document.getElementById("backBtn");
+const bingeBtn = document.getElementById("bingeBtn");
+const headerTitle = document.getElementById("headerTitle");
+const headerSub = document.getElementById("headerSub");
+const progressText = document.getElementById("progressText");
+
+// Theme
+const themeBtn = document.getElementById("themeBtn");
+function applyTheme(t) {
+  if (t) document.documentElement.setAttribute("data-theme", t);
+  else document.documentElement.removeAttribute("data-theme");
+  const dark = t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  themeBtn.textContent = dark ? "☀️" : "🌙";
+}
+applyTheme(safeStore.sessionGet("theme"));
+themeBtn.addEventListener("click", () => {
+  const isDark = document.documentElement.getAttribute("data-theme") === "dark" ||
+    (!document.documentElement.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  const next = isDark ? "light" : "dark";
+  safeStore.sessionSet("theme", next);
+  applyTheme(next);
+});
+
+function updateProgress() {
+  const count = EPISODES.filter(e => isRead(e.ep)).length;
+  progressText.textContent = count > 0
+    ? `지금까지 ${count} / ${EPISODES.length}화 읽었어요. 탭해서 이어 보세요!`
+    : `1화부터 ${EPISODES.length}화까지 탭해서 바로 감상하세요.`;
+}
+
+function renderGrid() {
+  epGrid.innerHTML = "";
+  const list = currentEra === "all" ? EPISODES : EPISODES.filter(e => e.era === currentEra);
+  list.forEach(item => {
+    const btn = document.createElement("button");
+    btn.className = "ep-card";
+    btn.innerHTML = `
+      <div class="thumb-wrap">
+        <img src="img/ep${pad2(item.ep)}.webp" alt="${item.ep}화 썸네일" loading="lazy">
+        <span class="ep-badge">${item.ep}화</span>
+        ${isRead(item.ep) ? '<span class="read-badge">읽음</span>' : ''}
+      </div>
+      <div class="ep-info">
+        <span class="era-tag">${item.era}</span>
+        <h3 class="ep-title">${item.title}</h3>
+      </div>
+    `;
+    btn.addEventListener("click", () => openEpisode(item.ep));
+    epGrid.appendChild(btn);
+  });
+  updateProgress();
+}
+
+function openList() {
+  isBinge = false;
+  currentEp = null;
+  listView.classList.remove("hidden");
+  readerView.classList.add("hidden");
+  backBtn.classList.add("hidden");
+  bingeBtn.classList.remove("hidden");
+  headerTitle.textContent = "《우가뿌가 반도실록》";
+  headerSub.textContent = `${EPISODES.length}화 · 총 ${EPISODES.length * 4}장`;
+  renderGrid();
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function openEpisode(epNum) {
+  isBinge = false;
+  currentEp = epNum;
+  markRead(epNum);
+  const item = EPISODES.find(e => e.ep === epNum);
+  listView.classList.add("hidden");
+  readerView.classList.remove("hidden");
+  backBtn.classList.remove("hidden");
+  bingeBtn.classList.add("hidden");
+  document.getElementById("readerHeader").classList.remove("hidden");
+  document.getElementById("readerNav").classList.remove("hidden");
+
+  headerTitle.textContent = `${item.ep}화 · ${item.title}`;
+  headerSub.textContent = `${item.era} · 4장`;
+  document.getElementById("readerEra").textContent = item.era;
+  document.getElementById("readerTitle").textContent = `${item.ep}화 · ${item.title}`;
+  document.getElementById("readerDesc").textContent = item.desc;
+
+  const stack = document.getElementById("pagesStack");
+  stack.innerHTML = "";
+  const frame = document.createElement("div");
+  frame.className = "page-frame";
+  frame.innerHTML = `
+    <img src="img/ep${pad2(epNum)}.webp" alt="${epNum}화 전체 (4장)">
+    <div class="page-num">${epNum}화 · 4장 전체</div>
+  `;
+  stack.appendChild(frame);
+
+  document.getElementById("prevEpBtn").disabled = epNum <= 1;
+  document.getElementById("nextEpBtn").disabled = epNum >= EPISODES.length;
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function openBinge() {
+  isBinge = true;
+  currentEp = null;
+  listView.classList.add("hidden");
+  readerView.classList.remove("hidden");
+  backBtn.classList.remove("hidden");
+  bingeBtn.classList.add("hidden");
+  document.getElementById("readerHeader").classList.add("hidden");
+  document.getElementById("readerNav").classList.add("hidden");
+
+  headerTitle.textContent = `전체 정주행 (1~${EPISODES.length}화)`;
+  headerSub.textContent = `총 ${EPISODES.length * 4}장 스크롤 뷰`;
+
+  const stack = document.getElementById("pagesStack");
+  stack.innerHTML = "";
+  EPISODES.forEach(item => {
+    const block = document.createElement("section");
+    block.className = "binge-ep-block";
+    block.innerHTML = `
+      <div class="binge-divider">
+        <span class="ep-num">${item.ep}화</span>
+        <span class="ep-name">${item.title}</span>
+      </div>
+    `;
+    const frame = document.createElement("div");
+    frame.className = "page-frame";
+    frame.style.marginBottom = "10px";
+    frame.innerHTML = `
+      <img src="img/ep${pad2(item.ep)}.webp" alt="${item.ep}화 전체" loading="lazy">
+    `;
+    block.appendChild(frame);
+    stack.appendChild(block);
+  });
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+document.getElementById("filterBar").addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (!chip) return;
+  currentEra = chip.dataset.era;
+  document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c === chip));
+  renderGrid();
+});
+
+backBtn.addEventListener("click", openList);
+document.getElementById("toListBtn").addEventListener("click", openList);
+bingeBtn.addEventListener("click", openBinge);
+document.getElementById("prevEpBtn").addEventListener("click", () => {
+  if (currentEp > 1) openEpisode(currentEp - 1);
+});
+document.getElementById("nextEpBtn").addEventListener("click", () => {
+  if (currentEp < EPISODES.length) openEpisode(currentEp + 1);
+});
+
+openList();
+</script>
+</body>
+</html>
