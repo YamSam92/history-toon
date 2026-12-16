@@ -424,7 +424,7 @@
       <button id="backBtn" class="btn btn-icon hidden" aria-label="목록으로">←</button>
       <div>
         <h1 class="brand-title" id="headerTitle">《우가뿌가 반도실록》</h1>
-        <div class="brand-sub" id="headerSub">1화 ~ 49화 · 총 196장</div>
+        <div class="brand-sub" id="headerSub">1화 ~ 50화 · 총 200장</div>
       </div>
     </div>
     <div class="actions">
@@ -443,7 +443,7 @@
   </div>
 
   <div class="filter-wrap" id="filterBar">
-    <button class="chip active" data-era="all">전체 (49)</button>
+    <button class="chip active" data-era="all">전체 (50)</button>
     <button class="chip" data-era="구석기">구석기 (1~3)</button>
     <button class="chip" data-era="신석기">신석기 (4~6)</button>
     <button class="chip" data-era="청동기·고조선">청동기·고조선 (7~10)</button>
@@ -455,7 +455,7 @@
     <button class="chip" data-era="남북국">남북국 (29~31)</button>
     <button class="chip" data-era="후삼국">후삼국 (32~34)</button>
     <button class="chip" data-era="고려">고려 (35~45)</button>
-    <button class="chip" data-era="조선">조선 (46~49)</button>
+    <button class="chip" data-era="조선">조선 (46~50)</button>
   </div>
 
   <div class="grid" id="epGrid"></div>
@@ -526,6 +526,7 @@ const EPISODES = [
   { ep: 47, era: "조선", title: "제1차 왕자의 난 · 아머드 태종과 함흥차사", desc: "1398 제1차 왕자의 난! 사병을 이끈 이방원 앞에서 대본을 놓친 정도전의 퇴장, 정종을 거쳐 왕위에 오른 이방원의 아머드 태종 진화, 사병 혁파·6조 직계제·호패법·신문고로 왕권을 꽉 잡고, 함흥으로 떠난 태조와 돌아오지 않는 사신들 — 1402 부자 재회와 1418 세종에게 붓으로 넘긴 왕좌" },
   { ep: 48, era: "조선", title: "세종대왕 · 훈민정음과 과학 르네상스", desc: "1420 집현전과 밤샘 워커홀릭 세종, 다크서클 내려온 황희와 학자들! 노비 출신 장영실을 발탁해 만든 측우기·앙부일구·자격루·혼천의의 과학 르네상스 — 1441 빗물을 자로 재고, 해시계 하나로 시간을 읽는 백성들, 1443 훈민정음 창제와 최만리 등의 반대를 넘은 1446 반포, 그리고 4군 6진·농사직설로 완성한 성군 세종의 시대" },
   { ep: 49, era: "조선", title: "문종과 계유정난 · 수양대군과 단종", desc: "고기 반찬과 밤샘으로 살이 찐 말년 세종과, 그 옆의 병약 미소년 아이돌 세자 문종! 대리청정부터 1450 즉위, 명 사신까지 사인 받으러 줄 서는 인기 — 그러나 2년 만에 승하해 김종서에게 12살 단종을 부탁한다. 어좌 뒤 장발+모피 망토의 수양대군과 민머리 책사 한명회의 살생부, 『어찌... 내가 왕이 될 상인가?』, 1453 계유정난의 거사 준비와 비 오는 밤 김종서 집, 도성 장악과 영의정 등극, 고립되는 어린 단종, 그리고 1455년 눈물의 선위 『숙부님께 드립니다』와 세조 즉위까지" },
+  { ep: 50, era: "조선", title: "단종과 사육신, 그리고 세조", desc: "1456년 영월 청령포 — 어린 단종 곁을 지키는 푸근하고 눈물 많은 영월 호장 엄흥도! 명 사신 환영 연회 날을 노린 사육신의 복위 모사 — 빨강·파랑·보라·주황 4색 포인트 선비단의 밀실 모의, 김질의 밀고로 거사가 탄로 난 뒤에도 장발+모피 망토의 세조와 민머리 한명회 앞에서 굽히지 않는 성삼문과 네 선비. 부러진 붓과 흩날리는 원고, 1457년 영월의 꺼진 촛불과 외로운 별 하나 — 그리고 원각사지 십층석탑과 간경도감의 불교 중흥, 6조 직계제 부활·직전법·진관 체제·『경국대전』 편찬 시작까지 세조의 업적 총정리! 다음 화는 성종과 사림, 경국대전 완성과 훈구 vs 사림" },
 ];
 
 const pad2 = n => String(n).padStart(2, "0");
