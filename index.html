@@ -424,7 +424,7 @@
       <button id="backBtn" class="btn btn-icon hidden" aria-label="목록으로">←</button>
       <div>
         <h1 class="brand-title" id="headerTitle">《우가뿌가 반도실록》</h1>
-        <div class="brand-sub" id="headerSub">1화 ~ 48화 · 총 192장</div>
+        <div class="brand-sub" id="headerSub">1화 ~ 49화 · 총 196장</div>
       </div>
     </div>
     <div class="actions">
@@ -443,7 +443,7 @@
   </div>
 
   <div class="filter-wrap" id="filterBar">
-    <button class="chip active" data-era="all">전체 (48)</button>
+    <button class="chip active" data-era="all">전체 (49)</button>
     <button class="chip" data-era="구석기">구석기 (1~3)</button>
     <button class="chip" data-era="신석기">신석기 (4~6)</button>
     <button class="chip" data-era="청동기·고조선">청동기·고조선 (7~10)</button>
@@ -455,7 +455,7 @@
     <button class="chip" data-era="남북국">남북국 (29~31)</button>
     <button class="chip" data-era="후삼국">후삼국 (32~34)</button>
     <button class="chip" data-era="고려">고려 (35~45)</button>
-    <button class="chip" data-era="조선">조선 (46~48)</button>
+    <button class="chip" data-era="조선">조선 (46~49)</button>
   </div>
 
   <div class="grid" id="epGrid"></div>
@@ -525,6 +525,7 @@ const EPISODES = [
   { ep: 46, era: "조선", title: "한양 천도와 새 나라 조선 · 유교·숭유억불과 킬방원", desc: "1394 한양 천도! 태조 이성계와 정도전이 고른 남산·북악·한강 명당에 경복궁과 4대문을 세우고, 숭유억불로 유교가 나라의 뼈대가 된 조선 초기 — 삼강오륜과 조상 제사, 신분제 예법 개그, 의정부·6조·전국 8도·농본억상 정비, 그리고 정도전의 신권주의 vs 킬방원 이방원의 왕권주의 대립과 1398 폭풍 전야" },
   { ep: 47, era: "조선", title: "제1차 왕자의 난 · 아머드 태종과 함흥차사", desc: "1398 제1차 왕자의 난! 사병을 이끈 이방원 앞에서 대본을 놓친 정도전의 퇴장, 정종을 거쳐 왕위에 오른 이방원의 아머드 태종 진화, 사병 혁파·6조 직계제·호패법·신문고로 왕권을 꽉 잡고, 함흥으로 떠난 태조와 돌아오지 않는 사신들 — 1402 부자 재회와 1418 세종에게 붓으로 넘긴 왕좌" },
   { ep: 48, era: "조선", title: "세종대왕 · 훈민정음과 과학 르네상스", desc: "1420 집현전과 밤샘 워커홀릭 세종, 다크서클 내려온 황희와 학자들! 노비 출신 장영실을 발탁해 만든 측우기·앙부일구·자격루·혼천의의 과학 르네상스 — 1441 빗물을 자로 재고, 해시계 하나로 시간을 읽는 백성들, 1443 훈민정음 창제와 최만리 등의 반대를 넘은 1446 반포, 그리고 4군 6진·농사직설로 완성한 성군 세종의 시대" },
+  { ep: 49, era: "조선", title: "문종과 계유정난 · 수양대군과 단종", desc: "1440년대 말 고기 반찬과 밤샘으로 살이 찐 말년 세종과 대리청정하는 세자 문종 — 1450 즉위 2년 만에 승하한 문종이 김종서에게 부탁한 12살 단종, 어좌 뒤 그림자 속 수양대군과 한명회의 살생부와 『내가 왕이 될 상인가?』, 1453 계유정난과 1455 단종의 선위, 영월 청령포 유배를 지킨 엄흥도의 눈물과 1456 사육신의 절개, 그리고 6조 직계제·직전법과 경국대전 편찬으로 왕권을 꽉 쥔 세조" },
 ];
 
 const pad2 = n => String(n).padStart(2, "0");
