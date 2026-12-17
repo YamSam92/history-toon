@@ -332,12 +332,7 @@
   .reader-header h2 {
     font-family: "Do Hyeon", sans-serif;
     font-size: 22px;
-    margin: 0 0 4px;
-  }
-  .reader-header p {
     margin: 0;
-    font-size: 13px;
-    color: var(--text-muted);
   }
 
   .pages-stack {
@@ -465,7 +460,6 @@
   <div class="reader-header" id="readerHeader">
     <span class="era-tag" id="readerEra"></span>
     <h2 id="readerTitle"></h2>
-    <p id="readerDesc"></p>
   </div>
   <div class="pages-stack" id="pagesStack"></div>
   <div class="reader-nav" id="readerNav">
@@ -652,7 +646,6 @@ function openEpisode(epNum) {
   headerSub.textContent = `${item.era} · 4장`;
   document.getElementById("readerEra").textContent = item.era;
   document.getElementById("readerTitle").textContent = `${item.ep}화 · ${item.title}`;
-  document.getElementById("readerDesc").textContent = item.desc;
 
   const stack = document.getElementById("pagesStack");
   stack.innerHTML = "";
